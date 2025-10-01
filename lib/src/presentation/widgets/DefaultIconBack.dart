@@ -1,0 +1,30 @@
+import 'package:flutter/material.dart';
+
+class Defaulticonback extends StatelessWidget {
+  final double left;
+  final double top;
+  
+  Defaulticonback({
+    required this.left,
+    required this.top
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      alignment: Alignment.topLeft,
+      margin: EdgeInsets.only(left: left, top: top), // mover el icono de regreso
+      child: IconButton(
+        //regresar
+        onPressed: () {
+          Navigator.pop(context);
+        },
+        icon: Icon(
+          Icons.arrow_back_ios,
+          size: 40,
+          color: Colors.white,
+        ),
+      ), // Icon // IconButton
+    ); // Container
+  }
+}
